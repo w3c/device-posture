@@ -501,11 +501,8 @@
           are as follows:
         </p>
         <ol class="algorithm">
-          <li>If |document:Document|'s [=Document/visibility state=] is
-          "hidden", then abort these steps.
-          </li>
           <li>Let |posture| be the result of invoking [=calculate the device
-          posture information=] with |document|.
+          posture information=] with |document:Document|.
           </li>
           <li>[=Queue a global task=] on the [=user interaction task source=]
           with |document|'s [=relevant global object=] to perform the following
